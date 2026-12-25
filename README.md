@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+## 🛠️ Languages and Technologies
+
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,mongodb,typescript,python,git,github,vscode,docker,kubernetes,aws&perline=8)](https://skillicons.dev)
+
 <!--
 **iamsajidhanif/iamsajidhanif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
