@@ -2,7 +2,7 @@
 
 ## 🛠️ Languages and Technologies
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,tailwind,js,typescript,react,nextjs,nodejs,express,mongodb,vercel,vscode,git,github,linux,docker,kubernetes,aws,python,babel&perline=8)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,tailwind,js,babel,typescript,react,redux,nextjs,mui,npm,nodejs,express,mongodb,vercel,vscode,git,github,linux,docker,kubernetes,aws,python,wordpress&perline=8)](https://skillicons.dev)
 
 <!--
 **iamsajidhanif/iamsajidhanif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
